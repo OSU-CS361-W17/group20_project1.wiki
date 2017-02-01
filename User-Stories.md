@@ -28,6 +28,11 @@
 
 **Confirmation:**  
 
+To test that this user story works, it will be confirmed with a test in MainTest.java with:
+* testPlaceShip()
+
+A test response request will be sent to the placeShip() function with the name of the ship, row and col placement, and whether it is vertical or horizontal. The function will then run it's course, and we will then verify that what is returned from the function matches our expected output.
+
 
 # User Story 4 - Random placement of AI ships
 **Card:** As a user, I want the AI to place its ships randomly on the board for each game, so that the game is new and challenging each time I play.  
