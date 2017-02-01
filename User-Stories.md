@@ -5,6 +5,7 @@
 * A loop should be used to simulate turns between AI and user, because both are required to get firing coordinates from different methods.
 * On the user turn the coordinates will be received from the form on the web page, so that the user can pick where they want to fire.
 * The AI can't think about where to fire at, but will instead pick random coordinates.
+* The coordinates should be between 1-10 in order to function, so this should be incorporated and tested.
 
 **Confirmation:**  
 
