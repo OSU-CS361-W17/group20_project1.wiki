@@ -21,7 +21,10 @@
 # User Story 3
 **Card:** As a user, I want to be able to place my ships on the board, so that I can choose my ship placement strategy each time I play.  
 
-**Conversation:**  
+**Conversation:**
+* If a ship is already placed on the board, it should not be able to be placed again.
+* The ship placements cannot overlap.
+* The ship should not be placed off of the board.
 
 **Confirmation:**  
 
