@@ -40,15 +40,13 @@
 * The user will benefit from this by getting a novel experience each time they play.
 
 **Confirmation:**  
-This user story will be confirmed by the following methods in our testing file: 
-* TODO TODO TODO 
-* TODO TODO TODO 
-* TODO TODO TODO   
+This user story will be confirmed by the following method in MainTest.java: 
+* testGetModel()
 
-In addition, to verify that the feature is working correctly, we can perform the following interactive test:  
-1. Start a new game of battleship. Note the position of ships on the AI's board.  
-2. Kill off the game instance (this clears the board).  
-3. Start another new game of battleship. Note the position of ships on the AI's board.  
-4. Compare the placements.  
-5. Repeat this cycle up to 10 more times, noting the placements each time.  
-6. If the placements differ, we can consider it a success and we will know that the randomization function is working. If the placement of the ships is the same each time, we will know that the randomization functionality is failing and consider the feature broken. (Note: there is a very small chance that the ships could be placed the same way each time even if the randomization is working. However, this is unlikely to happen in practice.)  
+This is an appropriate location for the test since the AI's ships are generated when the model is created.  
+
+Since the placement is random, we can't exactly test against a "known" value for a ship's coordinates. Instead, we created a test to check that the ship placement's randomization component is functional and able to take on values that cover the entire board. 
+
+The test sends a GET request to the server asking for a model 500 times (i.e. we generate 500 different models with 500 different AI ship placements). We store the largest and smallest values of a ship's coordinates from these 500 models in variables. Then, we assert that the largest value a coordinate took was equal to 10, and that the smallest was equal to 1 - essentially ensuring that the ships were placed in various places on the board, from the first to last possible coordinate. If these asserts pass, we know that the AI function does indeed place the ships randomly.
+
+There is a very small chance that this test fails if the randomization function doesn't output 1 or 10 at any point, which is certainly possible. However, with a sample size of 500 tests, this is very unlikely. We could run the test on a larger sample size, but it would take a longer amount of time to run the test.
