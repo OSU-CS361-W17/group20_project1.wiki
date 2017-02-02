@@ -11,6 +11,8 @@
 This user story will be confirmed by the following method in MainTest.java: 
 * testFireAt()
 
+testFireAt() is shared between this user story and user story two. This is because both user stories cover different parts of the firing feature, but exist in the same function.
+
 # User Story 2
 **Card:** As a user, I want to know when hits or misses occur, so that I can see the results of my firing and know when the game has been won. 
 
@@ -23,6 +25,8 @@ This user story will be confirmed by the following method in MainTest.java:
 **Confirmation:**  
 This user story will be confirmed by the following method in MainTest.java: 
 * testFireAt()
+
+testFireAt() is shared between this user story and user story two. This is because both user stories cover different parts of the firing feature, but exist in the same function.
 
 # User Story 3
 **Card:** As a user, I want to be able to place my ships on the board, so that I can choose my ship placement strategy each time I play.  
