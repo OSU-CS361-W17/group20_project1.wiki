@@ -14,8 +14,8 @@ This user story will be confirmed by the following method in MainTest.java:
 # User Story 2
 **Card:** As a user, I want to know when hits or misses occur, so that I can see the results of my firing and know when the game has been won. 
 
-**Conversation:**  
-* A check will be made to determine if the coordinates chosen will hit or miss a ship on the board.
+**Conversation:**
+* A check will be made to determine if the coordinates chosen (by the AI or user) will hit or miss a ship on the board.
 * Data will be stored in arrays for hits and misses so that they are monitored for the user.
 * Results of hits and misses will be sent to and shown on the board for the user to see.
 * A winner will be declared when there are no ships left on the board.
