@@ -11,7 +11,7 @@
 This user story will be confirmed by the following method in MainTest.java: 
 * testFireAt()
 
-The user story is finished when the function will place values between 1 and 10 into the variables "horizontal" and "vertical". If the function itself succeeds in returning correct values, then the turn system and variable assignment has succeeded. 
+The user story is finished when the function will place values between 1 and 10 into the variables "row" and "col". If the function itself succeeds in returning correct values, then the turn system and variable assignment has succeeded. 
 
 testFireAt() is shared between this user story and user story two. This is because both user stories cover different parts of the firing feature, but exist in the same function.
 
