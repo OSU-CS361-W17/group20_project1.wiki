@@ -8,15 +8,21 @@
 * The coordinates should be between 1-10 in order to function, so this should be incorporated and tested.
 
 **Confirmation:**  
-
+This user story will be confirmed by the following method in MainTest.java: 
+* testFireAt()
 
 # User Story 2
-**Card:** As a user, I want to know when hits or misses occur, so that I can see the results of my firing and know when the game has been won.  
+**Card:** As a user, I want to know when hits or misses occur, so that I can see the results of my firing and know when the game has been won. 
 
 **Conversation:**  
+* A check will be made to determine if the coordinates chosen will hit or miss a ship on the board.
+* Data will be stored in arrays for hits and misses so that they are monitored for the user.
+* Results of hits and misses will be sent to and shown on the board for the user to see.
+* A winner will be declared when there are no ships left on the board.
 
 **Confirmation:**  
-
+This user story will be confirmed by the following method in MainTest.java: 
+* testFireAt()
 
 # User Story 3
 **Card:** As a user, I want to be able to place my ships on the board, so that I can choose my ship placement strategy each time I play.  
