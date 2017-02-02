@@ -1,4 +1,4 @@
-# User Story 1
+# User Story 1 -- Getting the coordinates for firing
 **Card:** As a user, I want the AI and myself to be able to pick out coordinates to fire at, so that I can shoot at a specific square on the board.  
 
 **Conversation:**  
@@ -15,7 +15,7 @@ The user story is finished when the function will place values between 1 and 10 
 
 testFireAt() is shared between this user story and user story two. This is because both user stories cover different parts of the firing feature, but exist in the same function.
 
-# User Story 2
+# User Story 2 -- Using firing coordinates to record hit or miss
 **Card:** As a user, I want to know when hits or misses occur, so that I can see the results of my firing and know when the game has been won. 
 
 **Conversation:**
@@ -30,7 +30,7 @@ This user story will be confirmed by the following method in MainTest.java:
 
 testFireAt() is shared between this user story and user story two. This is because both user stories cover different parts of the firing feature, but exist in the same function.
 
-# User Story 3
+# User Story 3 -- User places ships on the board
 **Card:** As a user, I want to be able to place my ships on the board, so that I can choose my ship placement strategy each time I play.  
 
 **Conversation:**
