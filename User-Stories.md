@@ -1,9 +1,9 @@
-# User Story 1 -- Getting the coordinates for firing
+# User Story 1 - Getting the coordinates for firing
 **Card:** As a user, I want the AI and myself to be able to pick out coordinates to fire at, so that I can shoot at a specific square on the board.  
 
 **Conversation:**  
 * A loop should be used to simulate turns between AI and user, because both are required to get firing coordinates from different methods.
-* On the user turn the coordinates will be received from the form on the web page, so that the user can pick where they want to fire.
+* On the user takes a turn the coordinates will be received from the form on the web page, so that the user can pick where they want to fire.
 * The AI can't think about where to fire at, but will instead pick random coordinates.
 * The coordinates should be between 1-10 in order to function, so this should be incorporated and tested.
 
@@ -15,7 +15,7 @@ The user story is finished when the function will place values between 1 and 10 
 
 testFireAt() is shared between this user story and user story two. This is because both user stories cover different parts of the firing feature, but exist in the same function.
 
-# User Story 2 -- Using firing coordinates to record hit or miss
+# User Story 2 - Using firing coordinates to record hit or miss
 **Card:** As a user, I want to know when hits or misses occur, so that I can see the results of my firing and know when the game has been won. 
 
 **Conversation:**
@@ -30,7 +30,7 @@ This user story will be confirmed by the following method in MainTest.java:
 
 testFireAt() is shared between this user story and user story two. This is because both user stories cover different parts of the firing feature, but exist in the same function.
 
-# User Story 3 -- User places ships on the board
+# User Story 3 - User places ships on the board
 **Card:** As a user, I want to be able to place my ships on the board, so that I can choose my ship placement strategy each time I play.  
 
 **Conversation:**
@@ -43,7 +43,7 @@ testFireAt() is shared between this user story and user story two. This is becau
 To test that this user story works, it will be confirmed with a test in MainTest.java with:
 * testPlaceShip()
 
-A test response request will be sent to the placeShip() function with the name of the ship, row and col placement, and whether it is vertical or horizontal. The function will then run it's course, and we will then verify that what is returned from the function matches our expected output.
+A test response request will be sent to the placeShip() function with the name of the ship, row and col placement, and whether it is vertical or horizontal. The function will then run its course, and we will then also visually verify that what is returned from the function matches our expected output.
 
 
 # User Story 4 - Random placement of AI ships
